@@ -1,0 +1,231 @@
+                    <!DOCTYPE html>
+                    <html lang="en">
+                        <head>
+                            <meta charset="UTF-8">
+                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                            <link rel="preconnect" href="https://fonts.googleapis.com">
+                    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+                    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+                            <link rel="stylesheet" href="style.css">
+                            <title>Akaeme Chidera | Frontend Developer</title>
+                            <script src="https://kit.fontawesome.com/0fd1188039.js" crossorigin="anonymous"></script>
+                        </head>
+                            <body>
+                                <div class="header">
+                                    <div class="container">
+                                        <nav>
+                                            <h2 class="logo"> <span>W</span>alter.</h2>
+                                            <ul id="sidemenu">
+                                                <!-- <li><a href="#">Home</a></li> -->
+                                                <li><a href="#about">About</a></li>
+                                                <li><a href="#services">Services</a></li>
+                                                <li><a href="#portfolio">Portfolio</a></li>
+                                                <li><a href="#contact">Contact</a></li>
+                                                <i class="fa-solid fa-xmark fa" onclick="closemenu()"></i>
+
+                                            </ul>
+                                            <i class="fa-solid fa-bars fa" onclick="openmenu()"></i>
+                                        </nav>
+                                        <!-- <div class="image">
+                                            <img src="./images/images-removebg-preview.png" alt="my photo">
+                                        </div>
+                                        <div class="header-text">
+                                        <div class="nameTag">
+                                            <h1>Hi, I'm Akaeme <span> Walter</span></h1>
+                                            <p>Frontend Web Developer</p>
+                                        </div>
+                                        
+                                        </div>   -->
+
+                                    <!-- </div> -->
+
+                                <!-- </div> -->
+                                <div class="about-container" id="about">
+                                    <div class="about-img">
+                                        <img src="/images/logo.png.jpg" alt="">
+                                    </div>
+                                    <div class="about-me">
+                                        <h1>About Me</h1>
+                                        <p >I'm Akaeme Chidera Walter from Abia State,and  i am a passionate front-end web developer. <br>I love creating beautiful and  functional <br> websites, and i am always eager to learn new technologies.</p>
+                                        <div class="tab-tittle">
+                                            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                                            <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                                            <p class="tab-links" onclick="opentab('education')">Education</p>      
+                                        </div>
+                                        <div class="tab-contents active-tab" id="skills">
+                                        <ul>
+                                            <li><span>Web Development</span> <br>Responsive web design with React</li>
+                                        
+                                        </ul>
+                                        </div>
+                                        <div class="tab-contents" id="experience">
+                                            <ul>
+                                            <li><span>2023 - 2024</span> <br>Frontend Web Development Intern(Univelcity).</li>
+                                            <li><span>2024 - current</span> <br>Freelance Web Developer</li>
+                                            
+                                            
+                                            </ul>
+                                        </div>
+                                        <div class="tab-contents" id="education">
+                                            <ul>
+                                            <li><span>2022</span> <br>ND Computer Science(Yaba College of Technplogy)</li>
+                                            <li><span>2022 - Current</span> <br>B.S.C Computer Science(NOUN)...in view</li>
+                                            
+                                            </ul>
+                                        </div>
+                                    
+                                    
+                                    </div>
+                                </div>
+
+                                <div class="services" id="services">
+                                    <div class="container">
+                                        <h1 class="sub-title">My Services</h1>
+                                    </div>
+                                    <div class="services-list">
+                                        <div>
+                                            <i class="fa-solid fa-code"></i>
+                                            <h2>Web Design</h2>
+                                            <p>Building the visual and interactive elements of a website using HTML, CSS, JAVASCRIPT(REACT)</p>
+                                            <a href="#">Learn more</a>
+                                        </div>
+                                        <div>
+                                            <i class="fa-solid fa-mobile"></i>
+                                            <h2>Responsive Design</h2>
+                                            <p>Ensuring websites are mobile-friendly and look good on various devices </p>
+                                            <a href="#">Learn more</a>
+                                        </div>
+                                        <div>
+                                            <i class="fa-solid fa-rocket"></i>
+                                            <h2>Performance Optimization</h2>
+                                            <p>Making sure the website loads quickly and runs smoothly</p>
+                                            <a href="#">Learn more</a>
+                                        </div>
+                                        
+                                    </div>
+                                    
+                                </div>
+                                <div id="portfolio">
+                                    <div class="container">
+                                        <h1 class="sub-title">My Work</h1>
+                                        <div class="work-list">
+                                            <div class="work">
+                                                <img src="/images/aptech.png" alt="logo">
+                                                <div class="layer">
+                                                    <h3>Aptech Food Project</h3>
+                                                    <p>Aptech Food is a modern mobile application designed to make food ordering simple, fast, and enjoyable. The app allows users to browse a wide variety of meals, explore menus, add items to their cart, and place seamless orders. </p>
+                                                    <a href="https://figma-project-o55g.onrender.com/" target="_blank"><i class="fa-solid fa-link"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="work">
+                                                <img src="/images/lurukii.png" alt="logo">
+                                                <div class="layer">
+                                                    <h3>Loruki | Cloud hosting </h3>
+                                                    <p>A responsive cloud hosting landing page built with modern HTML, CSS, and Flexbox/Grid. 
+                                                        It showcases pricing plans, features, and a clean UI design. 
+                                                        Perfect for practicing front-end layout and responsive design.    </p>
+                                                    <a href="https://loruki-demo.onrender.com" target="_blank"><i class="fa-solid fa-link"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="work">
+                                                <img src="" alt="">
+                                                <div class="layer">
+                                                    <h3>social media tag</h3>
+                                                    <p>Lorem, ipsum dolor sit amet consectetur     </p>
+                                                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <a href="#" class="btn">see more</a>
+                                        </div>
+                                        <div  id="contact">
+                                            <div class="container">
+                                                <div class="row">
+                                                    <div class="contact-left">
+                                                        <h1 class="sub-title">Contact me</h1>
+                                                        <p><i class="fa-solid fa-paper-plane"></i>akaemechidera@gmail.com</p>
+                                                        <p><i class="fa-solid fa-phone"></i>+2349029935318</p>
+                                                        <div class="social-icons">
+                                                            <a href=""><i class="fa-brands fa-facebook"></i></a>
+                                                            <a href=""><i class="fa-brands fa-instagram"></i></a>
+                                                            <a href=""><i class="fa-brands fa-twitter"></i></a>
+                                                            <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                                                        </div>
+                                                        <div>
+                                                            <button class="btn2"><a href="/images/AKAEME CHIDERA - resume.pdf" download="">Download cv</a></button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="contact-right">
+                                                        <form name="submit-to-google-sheet">
+                                                            <input type="text" name="Name" placeholder="Your Name" required>
+                                                            <input type="email" name="Email" placeholder="Your Email" required>
+                                                            <textarea name="Message" id="" rows="6" placeholder="Your Message"></textarea>
+                                                            <button type="submit" class="btn2">Submit</button>
+                                                            <span id="msg"></span>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <div class="copyright">
+                                        <p>Copyright; 2025[akaeme chidera]</p>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <script>
+
+                                    let tablinks = document.getElementsByClassName('tab-links');
+                                    let tabcontents = document.getElementsByClassName('tab-contents');
+
+                                    function opentab(tabname){
+                                        for(tablink of tablinks){ 
+                                            tablink.classList.remove('active-link');
+                                        }
+                                        for(tabcontent of tabcontents){
+                                            tabcontent.classList.remove('active-tab');
+                                        }
+
+                                        event.currentTarget.classList.add('active-link');
+                                        document.getElementById(tabname).classList.add('active-tab');
+                                    }
+
+                                </script>
+
+                                <script>
+                                    let sidemenu = document.getElementById("sidemenu")
+
+                                    function openmenu(){
+                                        sidemenu.style.right = "0"
+                                    }
+
+                                    function closemenu(){
+                                        sidemenu.style.right = "-200px"
+                                    }
+                                </script>
+
+                                <script>
+                                        const scriptURL = 'https://script.google.com/macros/s/AKfycbzEfadmgAfV-ZGn3R93GawdOJd-XMR7zHHqEnJAPQyZYuFihPxJGHfwGSqTHx9KwpbL/exec'
+                                        const form = document.forms['submit-to-google-sheet']
+                                        const msg = document.getElementById("msg")
+
+                                        form.addEventListener('submit', e => {
+                                            e.preventDefault()
+                                            fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+                                            .then(response => {
+                                                msg.innerHTML = "message sent succefully"
+                                                setTimeout(function(){
+                                                    msg.innerHTML = ""
+                                                },5000)
+                                                form.reset()
+                                            })
+                                            .catch(error => console.error('Error!', error.message))
+                                        })
+                                </script>
+                            </body>
+                        </html>
